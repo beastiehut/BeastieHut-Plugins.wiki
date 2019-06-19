@@ -1,11 +1,6 @@
 # Pages and Attachments Comments Report #
 
-The plugin allows to display the comments (simple and inline) of the current page (and, and its descendents' comments, if selected) in a form of a table and also page attachments' comments (simple and inline) as a table.
-
-It has 2 macros:
-
-* Pages Comments
-* Attachments comments
+The plugin allows to display the comments (simple and inline) of the a page (+ its descendents' comments, if selected) in a form of a table and also page attachments' comments (simple and inline) as a table. By default simple comments for current page are displayed, but any other page can be specified.
 
 The icons in the top right of the page show the count of the comments on current page:
 
@@ -14,6 +9,11 @@ The icons in the top right of the page show the count of the comments on current
 * green - number of inline Resolved comments
 
 Icons are clickable - by clicking you will go to the first comment of relevant type on current page.
+
+The plugin has 2 macros:
+
+* Pages Comments
+* Attachments comments
 
 ## Pages Comments ##
 
