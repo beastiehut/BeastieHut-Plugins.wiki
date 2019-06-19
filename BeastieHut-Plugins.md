@@ -1,0 +1,1 @@
+The page for aggregating pages for plugins.
