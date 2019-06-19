@@ -7,15 +7,18 @@ The plugin allows to track all the actions on deleting pages in Confluence. You 
 
 ## Deleted Pages Details Space menu ##
 
+
 To open the menu, go to <b>Space Tools</b>, <b>Content Tools</b> and click on <b>Deleted Pages Details</b> tab.
 
 Here you can see the list of pages that were deleted in this space.
+
 
 The following columns are present:
 
 * <b>Title</b> - page title
 * <b>Deleted by</b> - user, who deleted page
 * <b>Deletion Time</b> - when the page was deleted
+
 
 ## Deleted Pages Administration Menu ##
 
