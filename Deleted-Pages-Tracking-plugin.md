@@ -18,6 +18,7 @@ The following columns are present:
 * <b>Deletion Time</b> - when the page was deleted
 
 ## Deleted Pages Administration Menu ##
+![](https://user-images.githubusercontent.com/47575249/60291224-2c70b600-9923-11e9-8575-72644782e02d.png)
 ![](https://user-images.githubusercontent.com/47575249/60291019-b10f0480-9922-11e9-993c-60c7419066f5.png)
 
 To open Deleted Pages Administration Menu go to Confluence Administration menu and in <b>ADMINISTRATION</b> section click on <b>Deleted Pages Admin Section</b>.
