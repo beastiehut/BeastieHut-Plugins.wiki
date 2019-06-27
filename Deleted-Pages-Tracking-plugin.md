@@ -34,3 +34,4 @@ The following columns are present:
 * <b>Space Key</b> - key of the space from which the statistics is displayed
 * <b>Deleted by</b> - user, who deleted page
 * <b>Deletion Time</b> - when the page was deleted
+![](https://marketplace-cdn.atlassian.com/files/images/3da59fbb-b424-4be8-a114-66b91217277f.png)
