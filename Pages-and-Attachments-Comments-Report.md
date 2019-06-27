@@ -1,13 +1,13 @@
 # Pages and Attachments Comments Report #
 
 The plugin allows to display the comments (simple and inline) of the a page (+ its descendents' comments, if selected) in a form of a table and also page attachments' comments (simple and inline) as a table. By default simple comments for current page are displayed, but any other page can be specified.
-
+![](https://marketplace-cdn.atlassian.com/files/images/b947ee4e-fe64-4946-ba2f-ce07e193ab01.png)
 The icons in the top right of the page show the count of the comments on current page:
 
 * grey - number of simple comments 
 * yellow - number of inline Unresolved comments
 * green - number of inline Resolved comments
-
+![](https://marketplace-cdn.atlassian.com/files/images/0829eb99-33a7-492f-8f23-f145321b8b93.png)
 Icons are clickable - by clicking you will go to the first comment of relevant type on current page.
 
 The plugin has 2 macros:
@@ -31,7 +31,7 @@ The macro has the following options:
 * <b>Creation date</b> - checkbox to show the date when the comment was created
 * <b>Date format</b> - specify the format in which the date should be displayed
 * <b>Descendents</b> - checkbox to display the comments from descendent pages
-
+![](https://marketplace-cdn.atlassian.com/files/images/dda53e75-3fa8-470a-8963-2a249ffae775.png)
 In the following fields you can specify the width of the corresponding column:
 
 You can specify the width in pixels or percentage for these columns:
