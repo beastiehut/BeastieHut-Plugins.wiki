@@ -11,8 +11,7 @@ After clicking 'View History', you navigate to the 'History' menu, where you can
 * Version
 * Description
 * Modifier
-* Modifier
-* Full Name
+* Modifier Full Name
 * Labels
 * Modification date
 * Actions
