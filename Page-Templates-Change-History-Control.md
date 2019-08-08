@@ -4,7 +4,7 @@ The plugin allow to track and control changes of pages templates in a space.
 
 The "Templates History" menu is available for space administrators and shows the list of the templates in the space with details.
 
-![templates](https://user-images.githubusercontent.com/47575249/62486044-e54dce80-b7c6-11e9-8554-1e0f612f7a6a.png)
+![location](https://user-images.githubusercontent.com/47575249/62730718-38bf5700-ba29-11e9-81b1-bedf34548e57.png)
 
 After clicking 'View History', you navigate to the 'History' menu, where you can see all the versions of the template with:
 
@@ -16,7 +16,7 @@ After clicking 'View History', you navigate to the 'History' menu, where you can
 * Modification date
 * Actions
 
-![history](https://user-images.githubusercontent.com/47575249/62486093-00b8d980-b7c7-11e9-9e7e-373979e37e5f.png)
+![imgpsh_fullsize_anim](https://user-images.githubusercontent.com/47575249/62730744-4543af80-ba29-11e9-9b74-17fd7381f78f.png)
 
 In actions you can do the corresponding with the template version:
 
