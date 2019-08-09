@@ -1,5 +1,3 @@
-# Page Templates Change History Control #
-
 The plugin allow to track and control changes of pages templates in a space and Global page templates.
 
 Two menus are present:
