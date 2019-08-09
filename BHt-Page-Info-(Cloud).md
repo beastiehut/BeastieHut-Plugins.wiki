@@ -1,4 +1,3 @@
-# BHt Page Info Plugin #
 ## For Confluence Cloud ##
 
 The macro allows to show the information about page, like:
