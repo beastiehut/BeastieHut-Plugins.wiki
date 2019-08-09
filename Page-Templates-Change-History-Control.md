@@ -29,9 +29,16 @@ After clicking 'View History', you navigate to the 'History' menu, where you can
 In actions you can do the corresponding with the template version:
 
 * <b><i>View the body of the version</i></b> - preview the body of this version of template
+
+![body](https://user-images.githubusercontent.com/47575249/62776403-330e5380-bab3-11e9-800f-c9479306efac.png)
+
 * <b><i>Restore the version</i></b> - restore the body of this version and create new version of template
 * <b><i>Delete version</i></b> - delete the version of the template and its data
 
 ## "Global Templates History" menu ##
 
+![global_menu](https://user-images.githubusercontent.com/47575249/62776374-1e31c000-bab3-11e9-940b-e96a2432ff95.png)
+
 It is accessible for Confluence administrators and gives the same options as space Templates History menu.
+
+![global_history](https://user-images.githubusercontent.com/47575249/62776388-28ec5500-bab3-11e9-9a65-f19568521068.png)
