@@ -1,4 +1,3 @@
-# Pages and Attachments Comments Report #
 
 The plugin allows to display the comments (simple and inline) of the a page (+ its descendents' comments, if selected) in a form of a table and also page attachments' comments (simple and inline) as a table. By default simple comments for current page are displayed, but any other page can be specified.
 ![](https://marketplace-cdn.atlassian.com/files/images/b947ee4e-fe64-4946-ba2f-ce07e193ab01.png)
@@ -9,6 +8,14 @@ The icons in the top right of the page show the count of the comments on current
 * green - number of inline Resolved comments
 ![](https://marketplace-cdn.atlassian.com/files/images/0829eb99-33a7-492f-8f23-f145321b8b93.png)
 Icons are clickable - by clicking you will go to the first comment of relevant type on current page.
+
+You can control where to display icons in <b>Icons Panel Location</b> menu:
+
+* In all spaces
+* In all spaces except specified ones
+* In specified spaces only
+
+![image](https://user-images.githubusercontent.com/47575249/63224490-ab6cc700-c1cd-11e9-865c-43f98f11321d.png)
 
 The plugin has 2 macros:
 
