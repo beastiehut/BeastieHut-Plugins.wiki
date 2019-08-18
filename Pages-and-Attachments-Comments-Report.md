@@ -30,6 +30,8 @@ The plugin has 2 macros:
 
 ## Pages Comments ##
 
+![image](https://user-images.githubusercontent.com/47575249/63224601-44e8a880-c1cf-11e9-967a-264f115f96cb.png)
+
 By default the macro shows simple comments, but you can control the table comments displaying.
 
 The macro has the following options:
@@ -59,6 +61,8 @@ You can specify the width in pixels or percentage for these columns:
 Example : "120", "120px", "24%"
 
 ## Attachments Comments ##
+
+![image](https://user-images.githubusercontent.com/47575249/63224620-93964280-c1cf-11e9-93b4-3b4547629311.png)
 
 * <b>Show Inline comments</b> - Display Inline comments of attachments, not simple ones
 
