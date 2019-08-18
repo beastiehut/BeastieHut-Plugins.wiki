@@ -5,13 +5,13 @@ The plugin allows to display the comments (simple and inline) of the a page (+ i
 
 The icons in the top right of the page show the count of the comments on current page:
 
+![image](https://user-images.githubusercontent.com/47575249/63224523-13231200-c1ce-11e9-90c1-f6ae23a078eb.png)
+
 * Number of content simple comments 
 * Number of content inline Unresolved comments
 * Number of content inline Resolved comments
 * Number of attachments inline Unresolved comments
 * Number of attachments inline Resolved comments
-
-![image](https://user-images.githubusercontent.com/47575249/63224523-13231200-c1ce-11e9-90c1-f6ae23a078eb.png)
 
 Icons are clickable - by clicking you will go to the first comment of relevant type on current page.
 
