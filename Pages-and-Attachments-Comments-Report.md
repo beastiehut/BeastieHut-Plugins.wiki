@@ -30,7 +30,7 @@ The plugin has 2 macros:
 
 ## Pages Comments ##
 
-![image](https://user-images.githubusercontent.com/47575249/63224601-44e8a880-c1cf-11e9-967a-264f115f96cb.png)
+![image](https://user-images.githubusercontent.com/47575249/63224675-3bac0b80-c1d0-11e9-84b4-1e5a56add5c7.png)
 
 By default the macro shows simple comments, but you can control the table comments displaying.
 
