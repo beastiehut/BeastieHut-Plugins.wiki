@@ -1,12 +1,18 @@
 
 The plugin allows to display the comments (simple and inline) of the a page (+ its descendents' comments, if selected) in a form of a table and also page attachments' comments (simple and inline) as a table. By default simple comments for current page are displayed, but any other page can be specified.
+
 ![](https://marketplace-cdn.atlassian.com/files/images/b947ee4e-fe64-4946-ba2f-ce07e193ab01.png)
+
 The icons in the top right of the page show the count of the comments on current page:
 
-* grey - number of simple comments 
-* yellow - number of inline Unresolved comments
-* green - number of inline Resolved comments
-![](https://marketplace-cdn.atlassian.com/files/images/0829eb99-33a7-492f-8f23-f145321b8b93.png)
+* Number of content simple comments 
+* Number of content inline Unresolved comments
+* Number of content inline Resolved comments
+* Number of attachments inline Unresolved comments
+* Number of attachments inline Resolved comments
+
+![image](https://user-images.githubusercontent.com/47575249/63224523-13231200-c1ce-11e9-90c1-f6ae23a078eb.png)
+
 Icons are clickable - by clicking you will go to the first comment of relevant type on current page.
 
 You can control where to display icons in <b>Icons Panel Location</b> menu:
