@@ -11,7 +11,7 @@ The <b>"Templates History"</b> menu is available for <b>space administrators</b>
 
 ![location](https://user-images.githubusercontent.com/47575249/62730718-38bf5700-ba29-11e9-81b1-bedf34548e57.png)
 
-After clicking 'View History', you navigate to the 'History' menu, where you can see all the versions of the template with:
+After clicking <b>'View History'</b>, you navigate to the <b>'History'</b> menu, where you can see all the versions of the template with:
 
 * Version
 * Description
@@ -37,6 +37,6 @@ In <b>Actions</b> column you can do the corresponding with the template version:
 
 ![global_menu](https://user-images.githubusercontent.com/47575249/62776374-1e31c000-bab3-11e9-940b-e96a2432ff95.png)
 
-It is accessible for Confluence administrators and gives the same options as space Templates History menu.
+It is accessible for Confluence administrators and gives the same options as space <b>Templates History</b> menu.
 
 ![global_history](https://user-images.githubusercontent.com/47575249/62776388-28ec5500-bab3-11e9-9a65-f19568521068.png)
