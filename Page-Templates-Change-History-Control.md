@@ -24,7 +24,7 @@ After clicking 'View History', you navigate to the 'History' menu, where you can
 
 ![imgpsh_fullsize_anim](https://user-images.githubusercontent.com/47575249/62730744-4543af80-ba29-11e9-9b74-17fd7381f78f.png)
 
-In actions you can do the corresponding with the template version:
+In <b>Actions</b> column you can do the corresponding with the template version:
 
 * <b><i>View the body of the version</i></b> - preview the body of this version of template
 
