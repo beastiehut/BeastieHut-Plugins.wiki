@@ -3,6 +3,8 @@ The plugin allows to display the comments (simple and inline) of the a page (+ i
 
 ![](https://marketplace-cdn.atlassian.com/files/images/b947ee4e-fe64-4946-ba2f-ce07e193ab01.png)
 
+## Panel with comments icons ##
+
 The icons in the top right of the page show the count of the comments on current page:
 
 ![image](https://user-images.githubusercontent.com/47575249/63224523-13231200-c1ce-11e9-90c1-f6ae23a078eb.png)
