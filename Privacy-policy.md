@@ -10,7 +10,7 @@ This policy is intended to precise the Atlassian's privacy policy which you read
 
 ## About Us ##
 
-BeastieHut Company Ukraine, Kiev Shevchenko street
+BeastieHut, Ukraine, Kyiv
 
 ## Data Collecting ##
 
