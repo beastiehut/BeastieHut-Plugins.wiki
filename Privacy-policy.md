@@ -1,17 +1,11 @@
 # Privacy policy #
 
-## Description ##
+Protecting your data and privacy is an important goal for us. All our server and cloud apps do not collect or store your personal data for the present moment. Please feel free to contact us in case you have any questions.
 
-For us it is very important to protect your personal data.
-
-Protecting your data and privacy is an important goal for us. Please feel free to contact us in case you have any questions.
-
-This policy is intended to precise the Atlassian's privacy policy which you read and accepted when downloading or installing a plug-in.
+After downloading and installing server plugin, the data is stored in your Confluence DB.
 
 ## About Us ##
 
-BeastieHut, Ukraine, Kyiv
-
-## Data Collecting ##
-
-We do not collect personal data in our functionality for the present moment.
+BeastieHut
+Ukraine, Kyiv
+email - beastiehut@gmail.com
