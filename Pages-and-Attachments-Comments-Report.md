@@ -42,7 +42,9 @@ In this menu you can select the type of panel:
 * Number of content inline Resolved comments
 * Number of attachments inline Unresolved comments
 * Number of attachments inline Resolved comments
+<br />
 <b>Advanced</b>
+<br />
 * Number of content simple comments 
 * Number of content parent inline Unresolved comments / Number of all content inline Unresolved comments
 * Number of content parent inline Resolved comments / Number of all content inline Resolved comments
