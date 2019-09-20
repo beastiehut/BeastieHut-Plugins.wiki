@@ -7,23 +7,47 @@ The plugin allows to display the comments (simple and inline) of the a page (+ i
 
 The icons in the top right of the page show the count of the comments on current page:
 
-![image](https://user-images.githubusercontent.com/47575249/63224523-13231200-c1ce-11e9-90c1-f6ae23a078eb.png)
-
-* Number of content simple comments 
-* Number of content inline Unresolved comments
-* Number of content inline Resolved comments
-* Number of attachments inline Unresolved comments
-* Number of attachments inline Resolved comments
+![serv_comm_panel_types](https://user-images.githubusercontent.com/47575249/65322776-6236db00-dbb0-11e9-859a-db16ffb09781.png)
 
 Icons are clickable - by clicking you will go to the first comment of relevant type on current page.
 
-You can control where to display icons in <b>Icons Panel Location</b> menu:
+The icons panel is controlled through Bht Comments Plugin admin menu:
+
+![serv_comm_adm_menu](https://user-images.githubusercontent.com/47575249/65322727-48959380-dbb0-11e9-8028-8c13982f83ed.png)
+
+It has 2 sections:
+
+# Icons Panel Location
+# Icons Panel Type
+
+### Icons Panel Location ###
+
+![image](https://user-images.githubusercontent.com/47575249/63224490-ab6cc700-c1cd-11e9-865c-43f98f11321d.png)
+
+In this menu you can control where to display icons panel:
 
 * In all spaces
 * In all spaces except specified ones
 * In specified spaces only
 
-![image](https://user-images.githubusercontent.com/47575249/63224490-ab6cc700-c1cd-11e9-865c-43f98f11321d.png)
+### Icons Panel Type ###
+
+![serv_comm_adm_menu_look](https://user-images.githubusercontent.com/47575249/65322899-ac1fc100-dbb0-11e9-8e55-10068db808db.png)
+
+In this menu you can select the type of panel:
+
+# Default
+* Number of content simple comments 
+* Number of content inline Unresolved comments
+* Number of content inline Resolved comments
+* Number of attachments inline Unresolved comments
+* Number of attachments inline Resolved comments
+# Advanced
+* Number of content simple comments 
+* Number of content parent inline Unresolved comments / Number of all content inline Unresolved comments
+* Number of content parent inline Resolved comments / Number of all content inline Resolved comments
+* Number of parent attachments inline Unresolved comments / Number of all attachments inline Unresolved comments
+* Number of parent attachments inline Resolved comments / Number of all attachments inline Resolved comments
 
 The plugin has 2 macros:
 
