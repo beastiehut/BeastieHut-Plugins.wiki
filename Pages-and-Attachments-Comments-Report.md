@@ -11,14 +11,14 @@ The icons in the top right of the page show the count of the comments on current
 
 Icons are clickable - by clicking you will go to the first comment of relevant type on current page.
 
-The icons panel is controlled through Bht Comments Plugin admin menu:
+The icons panel is controlled through <b>Bht Comments Plugin</b> admin menu:
 
 ![serv_comm_adm_menu](https://user-images.githubusercontent.com/47575249/65322727-48959380-dbb0-11e9-8028-8c13982f83ed.png)
 
 It has 2 sections:
 
-# Icons Panel Location
-# Icons Panel Type
+1. Icons Panel Location
+2. Icons Panel Type
 
 ### Icons Panel Location ###
 
@@ -36,13 +36,13 @@ In this menu you can control where to display icons panel:
 
 In this menu you can select the type of panel:
 
-# Default
+<b>Default</b>
 * Number of content simple comments 
 * Number of content inline Unresolved comments
 * Number of content inline Resolved comments
 * Number of attachments inline Unresolved comments
 * Number of attachments inline Resolved comments
-# Advanced
+<b>Advanced</b>
 * Number of content simple comments 
 * Number of content parent inline Unresolved comments / Number of all content inline Unresolved comments
 * Number of content parent inline Resolved comments / Number of all content inline Resolved comments
