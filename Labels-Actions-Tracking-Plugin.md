@@ -1,4 +1,4 @@
-The plugin allows to track all the actions(events) on page labels in Confluence. You can see what labels were 
+The plugin allows to track all the actions(events) on page labels in Confluence. You can see what labels were:
 * <span style="color:green">Created</span> - user created new label on a page
 * <span>Added</span> - user added existing label to a page
 * <span>Deleted</span> - user deleted label from a page, but it is present on other pages
@@ -27,11 +27,13 @@ The following columns are present:
 * Page - on what page the action on label was performed
 * Date - when the action was performed
 
+By default, the actions for last 7 days are displayed, you can use Dates range menu to select needed dates.
+
 ## Admin Labels Events menu ##
 
 ![labels_adm_location](https://user-images.githubusercontent.com/47575249/66632132-777fb200-ec10-11e9-970b-c8670570ff6d.png)
 
-To open Admin Labels Events menu go to Confluence Administration menu, in <b>ADMINISTRATION</b> section click on <b>Labels Events Report</b> tab.
+To open <b>Admin Labels Events</b> menu go to Confluence Administration menu, in <b>ADMINISTRATION</b> section click on <b>Labels Events Report</b> tab.
 
 Here you can specify the space from drop-down menu to see the information on labels events in this space.
 
