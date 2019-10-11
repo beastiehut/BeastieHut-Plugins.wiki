@@ -1,8 +1,8 @@
 The plugin allows to track all the actions(events) on page labels in Confluence. You can see what labels were 
-* Created - user created new label on a page
-* Added - user added existing label to a page
-* Deleted - user deleted label from a page, but it is present on other pages
-* Removed - user deleted label from page and as it was on no other pages, it was removed from space
+* <span style="color:green">Created</span> - user created new label on a page
+* <span>Added</span> - user added existing label to a page
+* <span>Deleted</span> - user deleted label from a page, but it is present on other pages
+* <span>Removed</span> - user deleted label from page and as it was on no other pages, it was removed from space
  on pages in all spaces. 
 
 The information can be viewed in:
@@ -13,8 +13,11 @@ The information can be viewed in:
 ## Space Labels Events menu ##
 
 To open the menu, go to <b>Space Tools</b>, <b>Content Tools</b> and click on <b>Labels Events Report</b> tab.
+
 ![](https://marketplace-cdn.atlassian.com/files/images/49ad1112-9c26-4680-89c6-e23eb5f4a682.png)
+
 Here you can see the actions on labels in this space.
+
 ![labels_space](https://user-images.githubusercontent.com/47575249/66631500-e8be6580-ec0e-11e9-86b3-c77597479d5b.png)
 The following columns are present:
 
