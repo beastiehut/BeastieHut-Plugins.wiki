@@ -7,11 +7,18 @@ Atlassian documentation on working with Links - https://confluence.atlassian.com
 
 Use 'Links Replacer' space tools menu to generate report on all the links in the space that are set to other Pages as Web links.
 
+![links_collector](https://user-images.githubusercontent.com/47575249/68754797-0e74cb00-0610-11ea-8d6f-4bf051e35661.png)
+
 ## Convert Web links to Confluence Page links ##
 
 Convert the links from Web Link format to Page Links.
 
+![links_convert](https://user-images.githubusercontent.com/47575249/68754808-16346f80-0610-11ea-8a62-db2f4a8900cd.png)
+
 ## See report on converted links ##
 
 See the results report on converted links from Web format to Confluence Page link format.
+
+![links_replaced](https://user-images.githubusercontent.com/47575249/68754819-1e8caa80-0610-11ea-90e6-26f0b5060395.png)
+
 After links conversion, all pages will be marked with 'Links replaced with BHt Links Replacer plugin' comment in Page History menu.
