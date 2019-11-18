@@ -11,7 +11,7 @@ Use 'Links Replacer' space tools menu to generate report on all the links in the
 
 ## Convert Web links to Confluence Page links ##
 
-Convert the links from Web Link format to Page Links.
+After running the links replacement, the web links that lead to the pages inside Confluence spaces are converted from Web Link format to Page Links. In such a way the links are treated as Confluence links, not just text.
 
 ![links_convert](https://user-images.githubusercontent.com/47575249/68754808-16346f80-0610-11ea-8a62-db2f4a8900cd.png)
 
