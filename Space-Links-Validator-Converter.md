@@ -1,3 +1,5 @@
+Links to pages within Confluence site are relative, which means that the links will remain correct and will not be broken after moving pages or renaming pages.
+
 If a link from one page to other Confluence page is set as Web Link (<b>absolute</b> - for example, using Insert > Link > Web Link), it will be ported as a fully-qualified URL, containing the current base URL. 
 
 Such links will have to be manually updated if the base URL is changed or if the page title is renamed.
@@ -5,6 +7,8 @@ Such links will have to be manually updated if the base URL is changed or if the
 In 'Links Replacer' space tools menu you can generate the list of links on all the pages of current space that are set to other Confluence pages as Web links (<b>absolute</b> links). 
 
 You can further convert the links to the correct format (<b>relative</b> Confluence Page links - for example, inserted by using Edit > Insert > Link, then from "Recently Viewed" or "Search").
+
+
 
 Atlassian documentation on working with Links - https://confluence.atlassian.com/doc/links-776656293.html.
 
