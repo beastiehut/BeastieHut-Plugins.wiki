@@ -1,7 +1,21 @@
 
-The plugin allows to display the comments (simple and inline) of the a page (+ its descendents' comments, if selected) in a form of a table and also page attachments' comments (simple and inline) as a table. By default simple comments for current page are displayed, but any other page can be specified.
+The plugin adds several options to work with comments:
 
-![](https://marketplace-cdn.atlassian.com/files/images/b947ee4e-fe64-4946-ba2f-ce07e193ab01.png)
+* Comments Dialog menu 
+* Comments icons panel
+* Two macros (Pages comments and Attachments comments)
+
+## Comments dialog ##
+
+Press 'U' on the keyboard or click last icon on the panel to open comments dialog with 3 tabs:
+
+* Simple comments
+* Inline Unresolved comments
+* Inline Resolved comments
+
+Each tab shows a sortable table of corresponding comments.
+
+![sidebar](https://user-images.githubusercontent.com/47575249/70389898-3c122180-19ce-11ea-94d6-2fd66bd329af.png)
 
 ## Panel with comments icons ##
 
