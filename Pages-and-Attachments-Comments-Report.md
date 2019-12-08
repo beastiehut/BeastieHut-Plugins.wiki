@@ -21,7 +21,7 @@ Each tab shows a sortable table of corresponding comments.
 
 The icons in the top right of the page show the count of the comments on current page:
 
-![serv_comm_panel_types](https://user-images.githubusercontent.com/47575249/65322776-6236db00-dbb0-11e9-859a-db16ffb09781.png)
+![31d1ccce-97a3-4fc1-960e-fbe7b5db1429](https://user-images.githubusercontent.com/47575249/70389957-db371900-19ce-11ea-89d1-b3d055b66c8f.png)
 
 Icons are clickable - by clicking you will go to the first comment of relevant type on current page.
 
