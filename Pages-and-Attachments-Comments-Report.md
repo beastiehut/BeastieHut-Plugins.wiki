@@ -66,12 +66,12 @@ In this menu you can select the type of panel:
 * Number of parent attachments inline Unresolved comments / Number of all attachments inline Unresolved comments
 * Number of parent attachments inline Resolved comments / Number of all attachments inline Resolved comments
 
-The plugin has 2 macros:
+## Macros ##
 
 * Pages Comments
 * Attachments comments
 
-## Pages Comments ##
+### Pages Comments ###
 
 ![image](https://user-images.githubusercontent.com/47575249/63224675-3bac0b80-c1d0-11e9-84b4-1e5a56add5c7.png)
 
@@ -103,7 +103,7 @@ You can specify the width in pixels or percentage for these columns:
 
 Example : "120", "120px", "24%"
 
-## Attachments Comments ##
+### Attachments Comments ###
 
 ![image](https://user-images.githubusercontent.com/47575249/63224620-93964280-c1cf-11e9-93b4-3b4547629311.png)
 
