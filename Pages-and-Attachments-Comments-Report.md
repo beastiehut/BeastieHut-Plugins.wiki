@@ -7,7 +7,7 @@ The plugin adds several options to work with comments:
 
 ## Comments dialog ##
 
-Press 'U' on the keyboard or click last icon on the panel to open comments dialog with 3 tabs:
+Press <b>'U'</b> on the keyboard or click last icon on the panel to open comments dialog with 3 tabs:
 
 * Simple comments
 * Inline Unresolved comments
