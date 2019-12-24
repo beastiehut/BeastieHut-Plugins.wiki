@@ -1,9 +1,27 @@
-The plugin adds the 'Content by Mentions' macro that generates the list of content where the specific user is mentioned.
+The plugin adds the following features:
 
-After you specify the user in 'User Name' field - the macro forms the list of content where this user was mentioned.
+# 'Content by Mentions' macro that generates the list of content where the specific user is mentioned.
+# '@mentioned users' icon that shows number of @mentioned users on current page
+# '@mentioned users' dialog with list of @mentioned users
+
+## 'Content by Mentions' macro ##
+
+After you specify the user in 'User Name' field - the macro forms the list of content in the space where this user was mentioned.
 
 ![mention_edit](https://user-images.githubusercontent.com/47575249/70264030-4d75e680-17a0-11ea-8825-8214276abbaf.png)
 
-The list contains pages, blogs, comments.
+The list contains pages and blogs.
 
 ![mentions_macro](https://user-images.githubusercontent.com/47575249/70263977-2ddebe00-17a0-11ea-935a-962f8343a921.png)
+
+## '@mentioned users' icon ##
+
+The icon shows a number of @mentioned users on current page.
+
+![ment_icon](https://user-images.githubusercontent.com/47575249/71408169-df596c80-2645-11ea-9a18-2c0f6cc30e4f.png)
+
+## '@mentioned users' dialog ##
+
+Click the icon or press <b>'D'</b> on keyboard to open the dialog with list of @mentioned users on current page.
+
+![ment_dialog](https://user-images.githubusercontent.com/47575249/71408181-f13b0f80-2645-11ea-9ecd-013f834d2c50.png)
