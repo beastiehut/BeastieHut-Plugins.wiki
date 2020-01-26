@@ -33,3 +33,6 @@ The plugin allows to display the comments (simple and inline) of the page in a f
 * <b>Page Inline Comments</b> - displays the table of inline comments from specified page
 * <b>Page Simple Comments</b> - displays the table of simple comments from specified page
 
+By default the macro displays comments from current page.
+
+*Page ID* option can be used to display comments from other page.
