@@ -26,8 +26,10 @@ The dialog has three tabs that allow to quickly switch between Simple, Inline Un
 
 ## Macros
 
+![macro](https://user-images.githubusercontent.com/47575249/73137893-85ddc680-4065-11ea-87f4-bac476606e6f.png)
+
 The plugin allows to display the comments (simple and inline) of the page in a form of a table using two macros:
 
 * <b>Page Inline Comments</b> - displays the table of inline comments from specified page
 * <b>Page Simple Comments</b> - displays the table of simple comments from specified page
-![macro](https://user-images.githubusercontent.com/47575249/73137893-85ddc680-4065-11ea-87f4-bac476606e6f.png)
+
