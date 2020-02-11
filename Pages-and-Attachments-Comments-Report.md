@@ -15,7 +15,7 @@ Press <b>'U'</b> on the keyboard or click last icon on the panel to open comment
 
 Each tab shows a sortable table of corresponding comments.
 
-![sidebar](https://user-images.githubusercontent.com/47575249/70389898-3c122180-19ce-11ea-94d6-2fd66bd329af.png)
+![Selection_041](https://user-images.githubusercontent.com/47575249/74272131-c0f32180-4d16-11ea-88b8-65c462f442cd.png)
 
 ## Panel with comments icons ##
 
