@@ -13,7 +13,7 @@ Press <b>'U'</b> on the keyboard or click last icon on the panel to open comment
 * Inline Unresolved comments
 * Inline Resolved comments
 
-Each tab shows a sortable table of corresponding comments.
+Each tab shows listed blocks of corresponding comments.
 
 ![Selection_041](https://user-images.githubusercontent.com/47575249/74272131-c0f32180-4d16-11ea-88b8-65c462f442cd.png)
 
