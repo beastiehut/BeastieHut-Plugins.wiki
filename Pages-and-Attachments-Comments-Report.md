@@ -105,6 +105,9 @@ Just Attachments comments icons will be displayed
 
 The menu controls if ![dialog_img](https://user-images.githubusercontent.com/47575249/82327702-75bc6f00-99e7-11ea-904c-face3484c8db.png) icon will be displayed.
 
+By clicking the icon, the comments menu is displayed.
+
+<b>Note:</b>Please note that if the icon is not displayed, you can anyway press <b>U</b> on the keyboard to open the menu.
 
 ## Macros ##
 
