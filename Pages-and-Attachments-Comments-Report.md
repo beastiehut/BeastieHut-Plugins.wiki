@@ -17,7 +17,11 @@ Each tab shows listed blocks of corresponding comments.
 
 ![Selection_041](https://user-images.githubusercontent.com/47575249/74272131-c0f32180-4d16-11ea-88b8-65c462f442cd.png)
 
-## *****  Panel with comments icons  ***** ##
+<hr>
+<br>
+<br>
+
+## *****  Panel with comments icons  *****
 
 The icons in the top right of the page show the count of the comments on current page:
 
@@ -48,7 +52,7 @@ In this menu you can control where to display icons panel:
 
 ![comm_panel_menu](https://user-images.githubusercontent.com/47575249/82325485-fed1a700-99e3-11ea-844f-d38b2512c9aa.png)
 
-In this menu, you can control how the icons panel icons will be displayed by changing the settings.
+In this menu, you can control how the icons panel will be displayed by changing the settings.
 
 There are two options:
 
@@ -95,7 +99,7 @@ Just Pages comments icons will be displayed
 
 ![just_att](https://user-images.githubusercontent.com/47575249/82327262-cda6a600-99e6-11ea-89a4-9658a530b70b.png)
 
-Just Attachmentscomments icons will be displayed
+Just Attachments comments icons will be displayed
 
 #### Display Main Dialog Icon
 
