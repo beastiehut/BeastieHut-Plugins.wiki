@@ -55,7 +55,7 @@ There are two options:
 * Select Panel Type
 * Display Main Dialog Icon
 
-<b>Select Panel Type</b>
+#### Select Panel Type
 
 Four options are present:
 
@@ -67,6 +67,7 @@ Four options are present:
 ![comm_drop](https://user-images.githubusercontent.com/47575249/82325697-540db880-99e4-11ea-942e-19cfd74634dc.png)
 
 <b>Default</b>
+
 ![default](https://user-images.githubusercontent.com/47575249/82327057-83252980-99e6-11ea-8d83-37a88066746e.png)
 
 * Number of content simple comments 
@@ -95,6 +96,11 @@ Just Pages comments icons will be displayed
 ![just_att](https://user-images.githubusercontent.com/47575249/82327262-cda6a600-99e6-11ea-89a4-9658a530b70b.png)
 
 Just Attachmentscomments icons will be displayed
+
+#### Display Main Dialog Icon
+
+The menu controls if ![dialog_img](https://user-images.githubusercontent.com/47575249/82327702-75bc6f00-99e7-11ea-904c-face3484c8db.png) icon will be displayed.
+
 
 ## Macros ##
 
