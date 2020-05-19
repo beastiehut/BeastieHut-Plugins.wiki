@@ -46,11 +46,28 @@ In this menu you can control where to display icons panel:
 
 ### Icons Panel Type ###
 
-![serv_comm_adm_menu_look](https://user-images.githubusercontent.com/47575249/65322899-ac1fc100-dbb0-11e9-8e55-10068db808db.png)
+![comm_panel_menu](https://user-images.githubusercontent.com/47575249/82325485-fed1a700-99e3-11ea-844f-d38b2512c9aa.png)
 
-In this menu you can select the type of panel:
+In this menu, you can control how the icons panel icons will be displayed by changing the settings.
+
+There are two options:
+
+* Select Panel Type
+* Display Main Dialog Icon
+
+<b>Select Panel Type</b>
+
+Four options are present:
+
+* <b>Default</b>
+* <b>Advanced</b>
+* <b>Just Page Comments</b>
+* <b>Just Attachments Comments</b>
+
+![comm_drop](https://user-images.githubusercontent.com/47575249/82325697-540db880-99e4-11ea-942e-19cfd74634dc.png)
 
 <b>Default</b>
+![default](https://user-images.githubusercontent.com/47575249/82327057-83252980-99e6-11ea-8d83-37a88066746e.png)
 
 * Number of content simple comments 
 * Number of content inline Unresolved comments
@@ -59,12 +76,25 @@ In this menu you can select the type of panel:
 * Number of attachments inline Resolved comments
 
 <b>Advanced</b>
+![adv](https://user-images.githubusercontent.com/47575249/82327081-8b7d6480-99e6-11ea-8a10-26eaa14f202e.png)
 
 * Number of content simple comments 
 * Number of content parent inline Unresolved comments / Number of all content inline Unresolved comments
 * Number of content parent inline Resolved comments / Number of all content inline Resolved comments
 * Number of parent attachments inline Unresolved comments / Number of all attachments inline Unresolved comments
 * Number of parent attachments inline Resolved comments / Number of all attachments inline Resolved comments
+
+<b>Just Page Comments</b>
+
+![just_page](https://user-images.githubusercontent.com/47575249/82327231-c1224d80-99e6-11ea-8e77-063eeb41ecc0.png)
+
+Just Pages comments icons will be displayed
+
+<b>Just Attachments Comments</b>
+
+![just_att](https://user-images.githubusercontent.com/47575249/82327262-cda6a600-99e6-11ea-89a4-9658a530b70b.png)
+
+Just Attachmentscomments icons will be displayed
 
 ## Macros ##
 
