@@ -5,7 +5,7 @@ The plugin adds several options to work with comments:
 * Comments icons panel
 * Two macros (Pages comments and Attachments comments)
 
-## Comments dialog ##
+##  *******   Comments dialog   ******* ##
 
 Press <b>'U'</b> on the keyboard or click last icon on the panel to open comments dialog with 3 tabs:
 
@@ -17,7 +17,7 @@ Each tab shows listed blocks of corresponding comments.
 
 ![Selection_041](https://user-images.githubusercontent.com/47575249/74272131-c0f32180-4d16-11ea-88b8-65c462f442cd.png)
 
-## Panel with comments icons ##
+## *****  Panel with comments icons  ***** ##
 
 The icons in the top right of the page show the count of the comments on current page:
 
@@ -34,7 +34,7 @@ It has 2 sections:
 1. Icons Panel Location
 2. Icons Panel Type
 
-### Icons Panel Location ###
+### *****  Icons Panel Location  *****
 
 ![image](https://user-images.githubusercontent.com/47575249/63224490-ab6cc700-c1cd-11e9-865c-43f98f11321d.png)
 
@@ -44,7 +44,7 @@ In this menu you can control where to display icons panel:
 * In all spaces except specified ones
 * In specified spaces only
 
-### Icons Panel Type ###
+### ****  Icons Panel Type  ****
 
 ![comm_panel_menu](https://user-images.githubusercontent.com/47575249/82325485-fed1a700-99e3-11ea-844f-d38b2512c9aa.png)
 
@@ -55,18 +55,18 @@ There are two options:
 * Select Panel Type
 * Display Main Dialog Icon
 
-#### Select Panel Type
+#### ***  Select Panel Type  ***
 
 Four options are present:
 
-* <b>Default</b>
-* <b>Advanced</b>
-* <b>Just Page Comments</b>
-* <b>Just Attachments Comments</b>
+* <b>1. Default</b>
+* <b>2. Advanced</b>
+* <b>3. Just Page Comments</b>
+* <b>4. Just Attachments Comments</b>
 
 ![comm_drop](https://user-images.githubusercontent.com/47575249/82325697-540db880-99e4-11ea-942e-19cfd74634dc.png)
 
-<b>Default</b>
+<b>1. Default</b>
 
 ![default](https://user-images.githubusercontent.com/47575249/82327057-83252980-99e6-11ea-8d83-37a88066746e.png)
 
@@ -76,7 +76,7 @@ Four options are present:
 * Number of attachments inline Unresolved comments
 * Number of attachments inline Resolved comments
 
-<b>Advanced</b>
+<b>2. Advanced</b>
 ![adv](https://user-images.githubusercontent.com/47575249/82327081-8b7d6480-99e6-11ea-8a10-26eaa14f202e.png)
 
 * Number of content simple comments 
@@ -85,13 +85,13 @@ Four options are present:
 * Number of parent attachments inline Unresolved comments / Number of all attachments inline Unresolved comments
 * Number of parent attachments inline Resolved comments / Number of all attachments inline Resolved comments
 
-<b>Just Page Comments</b>
+<b>3. Just Page Comments</b>
 
 ![just_page](https://user-images.githubusercontent.com/47575249/82327231-c1224d80-99e6-11ea-8e77-063eeb41ecc0.png)
 
 Just Pages comments icons will be displayed
 
-<b>Just Attachments Comments</b>
+<b>4. Just Attachments Comments</b>
 
 ![just_att](https://user-images.githubusercontent.com/47575249/82327262-cda6a600-99e6-11ea-89a4-9658a530b70b.png)
 
