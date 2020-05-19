@@ -103,6 +103,8 @@ Just Attachments comments icons will be displayed
 
 #### Display Main Dialog Icon
 
+![icon_check](https://user-images.githubusercontent.com/47575249/82329228-a8676700-99e9-11ea-948c-8fb9b44cb066.png)
+
 The menu controls if ![dialog_img](https://user-images.githubusercontent.com/47575249/82327702-75bc6f00-99e7-11ea-904c-face3484c8db.png) icon will be displayed.
 
 By clicking the icon, the comments menu is displayed.
