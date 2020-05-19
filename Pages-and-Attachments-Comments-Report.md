@@ -25,7 +25,7 @@ Each tab shows listed blocks of corresponding comments.
 
 The icons in the top right of the page show the count of the comments on current page:
 
-![31d1ccce-97a3-4fc1-960e-fbe7b5db1429](https://user-images.githubusercontent.com/47575249/70389957-db371900-19ce-11ea-89d1-b3d055b66c8f.png)
+![123](https://user-images.githubusercontent.com/47575249/82328640-d009ff80-99e8-11ea-8cad-51e813e9582c.png)
 
 Icons are clickable - by clicking you will go to the first comment of relevant type on current page.
 
