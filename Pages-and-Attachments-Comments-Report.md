@@ -9,7 +9,7 @@ The plugin adds several options to work with comments:
 
 You can generate the table of comments from all (any) space(s) in the <b>Comments Menu</b> located in your <b>Profile</b> section:
 
-![comm_profile_menu](https://user-images.githubusercontent.com/47575249/84149763-a2552b00-aa69-11ea-8b1e-d78320c0bff0.png)
+![comm_profile_menu](https://user-images.githubusercontent.com/47575249/84154044-4097bf80-aa6f-11ea-9509-10ffe35dd70f.png)
 
 To open the menu, choose your profile picture at the right side of the navigation, then choose <b>Comments Menu</b>
 
