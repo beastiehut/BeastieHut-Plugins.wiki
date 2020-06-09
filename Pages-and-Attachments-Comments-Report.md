@@ -27,13 +27,13 @@ Press <b>'U'</b> on the keyboard or click last ![comm_icon](https://user-images.
 
 Each tab shows listed blocks of corresponding comments.
 
-![Selection_041](https://user-images.githubusercontent.com/47575249/74272131-c0f32180-4d16-11ea-88b8-65c462f442cd.png)
+![comm_dialog](https://user-images.githubusercontent.com/47575249/84154155-6a50e680-aa6f-11ea-8b6d-55abfd60ac5b.png)
 
 <hr>
 <br>
 <br>
 
-## *****  Panel with comments icons  *****
+## Panel with comments icons
 
 The icons in the top right of the page show the count of the comments on current page:
 
@@ -50,7 +50,7 @@ It has 2 sections:
 1. Icons Panel Location
 2. Icons Panel Type
 
-### *****  Icons Panel Location  *****
+### Icons Panel Location
 
 ![image](https://user-images.githubusercontent.com/47575249/63224490-ab6cc700-c1cd-11e9-865c-43f98f11321d.png)
 
@@ -60,7 +60,7 @@ In this menu you can control where to display icons panel:
 * In all spaces except specified ones
 * In specified spaces only
 
-### ****  Icons Panel Type  ****
+### Icons Panel Type
 
 ![comm_panel_menu](https://user-images.githubusercontent.com/47575249/82325485-fed1a700-99e3-11ea-844f-d38b2512c9aa.png)
 
@@ -71,7 +71,7 @@ There are two options:
 * Select Panel Type
 * Display Main Dialog Icon
 
-#### ***  Select Panel Type  ***
+#### Select Panel Type
 
 Four options are present:
 
