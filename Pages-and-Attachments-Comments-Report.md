@@ -1,11 +1,22 @@
-
 The plugin adds several options to work with comments:
 
-* Comments Dialog menu 
-* Comments icons panel
+* Comments menu in profile section
+* Comments Dialog menu on current page
+* Comments icons panel on current page
 * Two macros (Pages comments and Attachments comments)
 
-##  *******   Comments dialog   ******* ##
+## Comments menu in Profile section
+
+You can generate the table of comments from all (any) space(s) in the 'Comments Menu' located in your Profile section:
+
+![comm_profile_menu](https://user-images.githubusercontent.com/47575249/84149763-a2552b00-aa69-11ea-8b1e-d78320c0bff0.png)
+
+To open the menu, choose your profile picture at the right side of the navigation, then choose <b>Comments Menu</b>
+
+![prof_menu_button](https://user-images.githubusercontent.com/47575249/84149652-7b96f480-aa69-11ea-9576-2be75807d752.png)
+
+
+##  Comments dialog
 
 Press <b>'U'</b> on the keyboard or click last icon on the panel to open comments dialog with 3 tabs:
 
