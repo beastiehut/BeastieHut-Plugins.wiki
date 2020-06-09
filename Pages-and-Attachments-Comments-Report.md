@@ -7,7 +7,7 @@ The plugin adds several options to work with comments:
 
 ## Comments menu in Profile section
 
-You can generate the table of comments from all (any) space(s) in the 'Comments Menu' located in your Profile section:
+You can generate the table of comments from all (any) space(s) in the <b>Comments Menu</b> located in your <b>Profile</b> section:
 
 ![comm_profile_menu](https://user-images.githubusercontent.com/47575249/84149763-a2552b00-aa69-11ea-8b1e-d78320c0bff0.png)
 
@@ -15,14 +15,15 @@ To open the menu, choose your profile picture at the right side of the navigatio
 
 ![prof_menu_button](https://user-images.githubusercontent.com/47575249/84149652-7b96f480-aa69-11ea-9576-2be75807d752.png)
 
-
 ##  Comments dialog
 
-Press <b>'U'</b> on the keyboard or click last icon on the panel to open comments dialog with 3 tabs:
+Press <b>'U'</b> on the keyboard or click last ![comm_icon](https://user-images.githubusercontent.com/47575249/84153665-d54ded80-aa6e-11ea-8f15-ee5311d018b7.png) icon on the panel to open comments dialog with 3 tabs:
 
 * (threaded) Page comments
 * Inline Unresolved comments
 * Inline Resolved comments
+
+<b>NOTE:</b> Please note that if the ![comm_icon](https://user-images.githubusercontent.com/47575249/84153665-d54ded80-aa6e-11ea-8f15-ee5311d018b7.png) icon is displayed in the icons panel is configured in the plugin admin section.
 
 Each tab shows listed blocks of corresponding comments.
 
