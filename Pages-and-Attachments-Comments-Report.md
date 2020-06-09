@@ -9,7 +9,7 @@ The plugin adds several options to work with comments:
 
 Press <b>'U'</b> on the keyboard or click last icon on the panel to open comments dialog with 3 tabs:
 
-* Simple comments
+* (threaded) Page comments
 * Inline Unresolved comments
 * Inline Resolved comments
 
@@ -74,16 +74,16 @@ Four options are present:
 
 ![default](https://user-images.githubusercontent.com/47575249/82327057-83252980-99e6-11ea-8d83-37a88066746e.png)
 
-* Number of content simple comments 
-* Number of content inline Unresolved comments
-* Number of content inline Resolved comments
+* Number of page comments 
+* Number of inline Unresolved comments
+* Number of inline Resolved comments
 * Number of attachments inline Unresolved comments
 * Number of attachments inline Resolved comments
 
 <b>2. Advanced</b>
 ![adv](https://user-images.githubusercontent.com/47575249/82327081-8b7d6480-99e6-11ea-8a10-26eaa14f202e.png)
 
-* Number of content simple comments 
+* Number of page comments 
 * Number of content parent inline Unresolved comments / Number of all content inline Unresolved comments
 * Number of content parent inline Resolved comments / Number of all content inline Resolved comments
 * Number of parent attachments inline Unresolved comments / Number of all attachments inline Unresolved comments
@@ -120,11 +120,11 @@ By clicking the icon, the comments menu is displayed.
 
 ![image](https://user-images.githubusercontent.com/47575249/63224675-3bac0b80-c1d0-11e9-84b4-1e5a56add5c7.png)
 
-By default the macro shows simple comments, but you can control the table comments displaying.
+By default, the macro shows page comments (at the bottom of a page), but you can control the table comments displaying.
 
 The macro has the following options:
 
-* <b>Show INLINE comments</b> - if switched on, the inline comments will be displayed instead of simple
+* <b>Show INLINE comments</b> - if switched on, the inline comments will be displayed instead of page ones
 * <b>Inline comments type</b> - If <b>Show INLINE comments</b> is selected, you can set here if you want to see all, just Resolved or just Unresolved inline comments
 * <b>Space Key</b> - select the space where the page to display the comments from, is located
 * <b>Page Title</b> - select the page from which to display comments
@@ -152,7 +152,7 @@ Example : "120", "120px", "24%"
 
 ![image](https://user-images.githubusercontent.com/47575249/63224620-93964280-c1cf-11e9-93b4-3b4547629311.png)
 
-* <b>Show Inline comments</b> - Display Inline comments of attachments, not simple ones
+* <b>Show Inline comments</b> - Display Inline comments of attachments, not page ones
 
 * <b>Space</b> - select the space with necessary page
 * <b>Page Title</b> - select the necessary page from the correct space
