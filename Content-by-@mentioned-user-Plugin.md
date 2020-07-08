@@ -6,11 +6,11 @@ The plugin adds the following features:
 
 ## 'Content by Mentions' macro ##
 
-If you specify the user in 'User Name' field - the macro forms the list of content in the space(s) where this user was mentioned. 
+If you specify the user in <b>'User Name'</b> field - the macro forms the list of content in the space(s) where this user was mentioned. 
 If no user is specified - the content will be displayed regards currently logged in user.
-The list of content will be gathered from the spaces defined in "Space Keys" field (if the field is empty, the content from the current space will be gathered).
+The list of content will be gathered from the spaces defined in <b>'Space Keys'</b> field (if the field is empty, the content from the current space will be gathered).
 
-![ment_macro_edit](https://user-images.githubusercontent.com/47575249/71408343-80482780-2646-11ea-8be7-3ca8b853aafd.png)
+![ment_edit_macro](https://user-images.githubusercontent.com/47575249/86918511-80fe6200-c12f-11ea-8211-81e2e75a35db.png)
 
 The list contains pages and blogs.
 
