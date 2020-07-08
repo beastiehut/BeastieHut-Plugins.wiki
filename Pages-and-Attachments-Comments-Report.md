@@ -93,6 +93,7 @@ Four options are present:
 * Number of attachments inline Resolved comments
 
 <b>2. Advanced</b>
+
 ![adv](https://user-images.githubusercontent.com/47575249/82327081-8b7d6480-99e6-11ea-8a10-26eaa14f202e.png)
 
 * Number of page comments 
